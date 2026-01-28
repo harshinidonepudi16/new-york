@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        /* Reset default styles */
+body, h1, h2, p, ul, li, nav, a {
+    margin: 0;
+    padding: 0;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background-color: #ff3300;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Menu Section Styles */
+.menu-section {
+    padding: 40px 20px;
+}
+/* Style for h2 titles (Category Names like 'Starters') */
+.menu-category h2 {
+    font-family: Arial, Helvetica, sans-serif; /* Beautiful font style */
+    font-size: 28px; /* Larger size for section headings */
+    color: #333; /* Dark text color */
+    text-align: center; /* Center the text */
+    position: relative; /* Allows us to add an underline effect */
+    margin-bottom: 20px; /* Space below the heading */
+}
+
+/* Underline effect */
+.menu-category h2::after {
+    content: ''; /* Create a pseudo element for the underline */
+    display: block; /* Make the underline take up space below the text */
+    width: 10%; /* Adjust underline width */
+    height: 3px; /* Thickness of the underline */
+    background-color: #ff6347; /* Tomato color for the underline */
+    margin: 8px auto 0; /* Center the underline with a bit of space above */
+}
+
+
+/* Menu Category Styles */
+.menu-category {
+    margin-bottom: 40px;
+}
+
+/* Menu Item Card Layout */
+.menu-items {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card-info {
+    padding: 15px;
+}
+
+.menu-card h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+
+/* Hover effect for cards */
+.menu-card:hover {
+    transform: translateY(-10px);
+}
+
+footer {
+    background-color: #ff3300;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Menu</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="menu-section">
+        <!-- Starters Section -->
+        <div class="menu-category">
+            <h2>Starters</h2>
+            <div class="menu-items">
+                <div class="menu-card">
+                    <img src="https://rakskitchen.net/wp-content/uploads/2022/01/crisp-corn-500x375.jpg" alt="Crispy Corn">
+                    <div class="menu-card-info">
+                        <h3>Crispy Corn</h3>
+                        <p>$5</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="C:\Users\harsh\OneDrive\Documents\paneer tikka.jpg" alt="Paneer Tikka">
+                    <div class="menu-card-info">
+                        <h3>Paneer Tikka</h3>
+                        <p>$4</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Course Section -->
+        <div class="menu-category">
+            <h2>Main Course</h2>
+            <div class="menu-items">
+                <div class="menu-card">
+                    <img src="C:\Users\harsh\OneDrive\Documents\butter chciken.jpg" alt="Butter Chicken">
+                    <div class="menu-card-info">
+                        <h3>Butter Chicken</h3>
+                        <p>$12</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="C:\Users\harsh\OneDrive\Documents\panner butter masala.jpg" alt="Paneer Butter Masala">
+                    <div class="menu-card-info">
+                        <h3>Paneer Butter Masala</h3>
+                        <p>$14</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desserts Section -->
+        <div class="menu-category">
+            <h2>Desserts</h2>
+            <div class="menu-items">
+                <div class="menu-card">
+                    <img src="C:\Users\harsh\OneDrive\Documents\red velvet cheese cake.jpg" alt="Red Velvet Cheesecake">
+                    <div class="menu-card-info">
+                        <h3>Red Velvet Cheesecake</h3>
+                        <p>$6</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="C:\Users\harsh\OneDrive\Documents\chcoclate cake.jpg" alt="Chocolate Cake">
+                    <div class="menu-card-info">
+                        <h3>Chocolate Cake</h3>
+                        <p>$5</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Tasty Bites
+    </footer>
+</body>
+</html>
